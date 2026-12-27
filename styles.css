@@ -45,6 +45,7 @@
 @media(max-width:760px){.debug-feature,.bootcamp-stage,.evidence-grid-single .evidence-card,.assessment-feature{grid-template-columns:1fr}.debug-image{height:clamp(360px,120vw,470px)}.debug-copy{padding:28px}.evidence-grid-single .evidence-image{height:250px}.evidence-grid-single .evidence-copy{padding:26px 28px}.assessment-copy{padding:37px 30px}.assessment-image{min-height:360px;max-height:460px}.bootcamp-stage>a{height:235px;min-height:0}.bootcamp-stage>div{padding:26px 28px}}
 
 /* Persistent navigation and compact visual numbering */
+.project-actions{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
 .site-header{position:sticky;top:0;box-shadow:0 4px 18px rgba(27,39,31,.045)}
 section[id]{scroll-margin-top:86px}
 .project-card{position:relative;overflow:visible}
