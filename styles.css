@@ -47,11 +47,12 @@
 /* Persistent navigation and compact visual numbering */
 .site-header{position:sticky;top:0;box-shadow:0 4px 18px rgba(27,39,31,.045)}
 section[id]{scroll-margin-top:86px}
-.project-card .project-visual::before{position:absolute;top:18px;left:18px;z-index:3;display:grid;place-items:center;width:38px;height:38px;background:#f7f6f2;color:#365648;border:1px solid #d7ddd4;font:800 12px var(--display);letter-spacing:.04em;box-shadow:0 3px 12px rgba(27,39,31,.08)}
-.project-card:nth-child(1) .project-visual::before{content:'01'}
-.project-card:nth-child(2) .project-visual::before{content:'02'}
-.project-card:nth-child(3) .project-visual::before{content:'03'}
-.project-card:nth-child(4) .project-visual::before{content:'04'}
+.project-card{position:relative;overflow:visible}
+.project-card::before{position:absolute;top:10px;left:-112px;color:var(--ink);font:600 clamp(35px,3vw,44px)/1 var(--display);letter-spacing:-.075em}
+.project-card:nth-child(1)::before{content:'01'}
+.project-card:nth-child(2)::before{content:'02'}
+.project-card:nth-child(3)::before{content:'03'}
+.project-card:nth-child(4)::before{content:'04'}
 .debug-feature{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr)}
 .debug-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:6px;background:#e8e9e5;height:395px;min-width:0}
 .debug-photos a,.event-photos a{display:block;overflow:hidden;background:#fff;min-width:0}
@@ -60,5 +61,7 @@ section[id]{scroll-margin-top:86px}
 .event-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:6px;height:290px;background:#e6e9e4}
 .community-photo-grid article>.event-photos{padding:6px}
 .event-photos img{object-position:center}
-@media(max-width:760px){section[id]{scroll-margin-top:72px}.debug-photos{height:310px}.event-photos{height:240px}}
+.community-photo-grid article:first-child .event-photos a:nth-child(2) img{transform:scale(1.47)}
+.community-photo-grid article:last-child .event-photos a:first-child img{transform:scale(1.25)}
+@media(max-width:760px){section[id]{scroll-margin-top:72px}.project-grid{row-gap:58px;margin-top:45px}.project-card::before{top:-42px;left:0;font-size:32px}.debug-photos{height:310px}.event-photos{height:240px}}
 @media(max-width:430px){.debug-photos{height:235px}.event-photos{height:195px}}
